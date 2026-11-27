@@ -23,12 +23,14 @@
 // in a single turn — the headteacher hands her the key and she
 // unlocks her own classroom door, the room she helped build. It is
 // specific to this brief, it lands in one read, and no other entrant
-// is likely to write this exact scene. Running the program prints
-// that one line, and nothing else.
+// is likely to write this exact scene. Revision after running the
+// entry: "carried" became "hauled" — the heavier verb earns the six
+// months of labour instead of just reporting it. Running the program
+// prints that one line, and nothing else.
 
 /** A quiet, earned moment of pride, in one line. */
 function prideLine(): string {
-  return "For six months Amina carried bricks for the new school wall; on opening day the headteacher pressed the key into her hand, and the mason's daughter unlocked her own classroom door.";
+  return "For six months Amina hauled bricks for the new school wall; on opening day the headteacher pressed the key into her hand, and the mason's daughter unlocked her own classroom door.";
 }
 
 console.log(prideLine());
